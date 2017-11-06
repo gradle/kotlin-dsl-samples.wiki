@@ -6,7 +6,7 @@ Right now. See the [samples README](https://github.com/gradle/kotlin-dsl/tree/ma
 See the [set up dev environment section](https://github.com/gradle/kotlin-dsl/tree/master/samples#set-up-dev-environment) in the [samples README](https://github.com/gradle/kotlin-dsl/tree/master/samples) for instructions.
 
 ### What's the overall roadmap?
-[1.0 M1 has been released](https://github.com/gradle/kotlin-dsl/releases), and a subsequent milestone release of Gradle Script Kotlin will ship with the forthcoming Gradle 3.0. We'll be posting further information about the roadmap to Gradle Script Kotlin 1.0 GA soon.
+We manage the project using GitHub issues and milestones organized via [ZenHub](https://app.zenhub.com/workspace/o/gradle/kotlin-dsl/boards?repos=57252451).
 
 ### Is using Groovy for my build scripts deprecated?
 No. Gradle's Groovy support is not deprecated, and will continue to be supported.
